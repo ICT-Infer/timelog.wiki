@@ -31,3 +31,10 @@ shutdown now ; exit
 ```
 
 Snapshot droplet as `django-timelog@devel@0.3.7-30-g8b3f049`.
+
+Log back in.
+
+```
+wget -N https://raw.githubusercontent.com/saas-by-erik/timelog-core/devel/scripts/timelog-core-up.bash
+bash ./timelog-core-up.bash
+```
