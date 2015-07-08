@@ -10,6 +10,9 @@ dpkg-reconfigure locales
 
 ```
 apt-get install sudo
+```
+
+```
 exit
 ```
 
