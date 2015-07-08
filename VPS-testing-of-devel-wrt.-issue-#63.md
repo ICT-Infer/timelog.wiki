@@ -24,7 +24,7 @@ bash ./timelog-install.bash
 ```
 systemctl enable timelog.service
 systemctl start timelog.service
-shutdown now
+shutdown now ; exit
 ```
 
 Snapshot droplet as `django-timelog@devel@0.3.7-30-g8b3f049`.
