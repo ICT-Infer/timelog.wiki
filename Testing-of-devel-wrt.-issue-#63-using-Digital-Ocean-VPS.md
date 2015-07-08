@@ -2,7 +2,7 @@ These are notes relating to the development process and are not of use to anyone
 
 Create a droplet on Digital Ocean. Use `uuidgen` to pick hostname.
 
-Log in as root on the droplet, then fix locales and install sudo.
+Log in as root on the droplet, then fix locales and install sudo, log out.
 
 ```
 dpkg-reconfigure locales
