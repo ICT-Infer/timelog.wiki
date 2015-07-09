@@ -1,6 +1,6 @@
 (The correct title of this page is *timelog-core on Link-Local IPv6* but GitHub strips the dashes.)
 
-Whereas mDNS works in Firefox, in curl it does not, at least not for me, so here's what I do to connect over IPv6 with curl. (Had mDNS worked in curl, I could've instead just said `curl -v6 http://triforce.local:8000/timelog/`.
+In curl, mDNS and Link-Local IPv6 do not work together, at least not for me, so here's what I do to connect over IPv6 with curl. (Had Link-Local IPv6 worked with mDNS in curl, I could've instead just said `curl -v6 http://triforce.local:8000/timelog/`.)
 
 `curl -vg http://[fe80::20f:b0ff:fe78:69f4%252]:8000/timelog/`
 ```
